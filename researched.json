@@ -443,9 +443,60 @@
       "pr_url": "https://github.com/lance-r17/agent-software-factory/pull/64",
       "pushed_head_sha": "f65fe613343cc466460873de788f03948addc25d",
       "push_verification": "OAuth device flow; temporary Ed25519 deploy key; SSH 443; remote tip verified; temporary credentials cleaned"
+    },
+    {
+      "date": "2026-11-28",
+      "slug": "scion",
+      "name": "Scion",
+      "version": "v0.3.0 · tag@7035829",
+      "route": "#/solutions/scion",
+      "route_en": "#/en/solutions/scion",
+      "website_version": "87064f5",
+      "branch": "solution/scion-2026-11-28",
+      "head_sha": "87064f5b870faffa0de8008d6b9016859920fae1",
+      "repo": "lance-r17/agent-software-factory",
+      "issue_number": 65,
+      "issue_url": "https://github.com/lance-r17/agent-software-factory/issues/65",
+      "pr_number": 66,
+      "pr_url": "https://github.com/lance-r17/agent-software-factory/pull/66",
+      "status": "published_as_preview_version",
+      "verification_level": "C",
+      "sources": [
+        "https://github.com/GoogleCloudPlatform/scion",
+        "https://github.com/GoogleCloudPlatform/scion/releases/tag/v0.3.0",
+        "https://github.com/GoogleCloudPlatform/scion/blob/7035829be4f38efe1ef43faed34404fbd78141e4/README.md",
+        "https://github.com/GoogleCloudPlatform/scion/blob/7035829be4f38efe1ef43faed34404fbd78141e4/go.mod",
+        "https://github.com/GoogleCloudPlatform/scion/blob/7035829be4f38efe1ef43faed34404fbd78141e4/docs-site/src/content/docs/concepts.md",
+        "https://github.com/GoogleCloudPlatform/scion/blob/7035829be4f38efe1ef43faed34404fbd78141e4/docs-site/src/content/docs/getting-started/install.md",
+        "https://github.com/GoogleCloudPlatform/scion/blob/7035829be4f38efe1ef43faed34404fbd78141e4/docs-site/src/content/docs/local/templates.md",
+        "https://github.com/GoogleCloudPlatform/scion/blob/7035829be4f38efe1ef43faed34404fbd78141e4/settings.yaml.example",
+        "https://github.com/GoogleCloudPlatform/scion/blob/7035829be4f38efe1ef43faed34404fbd78141e4/LICENSE"
+      ],
+      "verification": {
+        "repository_consistency": "passed: 21 skills, 20 deploy skills, 20 registered deploy skills, no errors or warnings",
+        "production_build": "passed",
+        "browser_checks": "passed: 24 routes at desktop and 375px, 48 route/viewport combinations",
+        "interactions": "passed: language switching with hash preservation, desktop tabs, mobile dropdown selection/Escape/focus restoration, manual modal, clipboard and downloads",
+        "downloaded_skill_bytes": {
+          "zh-CN": 16718,
+          "en": 18297
+        },
+        "console_errors": 0,
+        "local_http_errors": 0,
+        "horizontal_overflow": 0,
+        "english_cjk_residue": 0,
+        "snapshot": "passed: 15 items, 169 files verified by SHA-256, bilingual Scion skills included",
+        "approved_change_list": "13 files, 13 pushes, 0 deletions; no forbidden paths",
+        "push": "passed: temporary deploy key created, branch pushed over SSH 443 with strict host checking, remote tip verified, temporary credentials cleaned",
+        "pull_request": "open: PR #66 head SHA matches local and remote branch head",
+        "evidence_boundary": "Documentation and source review only; Scion CLI, containers, hosted mode, real models and benchmarks were not run."
+      },
+      "registry_pr_number": 6,
+      "registry_pr_url": "https://github.com/lance-r17/agent-software-factory-registry/pull/6",
+      "registry_pr_status": "awaiting_manual_merge"
     }
   ],
-  "latest_website_version": "f65fe61",
+  "latest_website_version": "87064f5",
   "orphaned_entries": [
     {
       "slug": "auto-code-rover",
