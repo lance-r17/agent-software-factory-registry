@@ -1,0 +1,52 @@
+{
+  "slug": "recodeagent",
+  "name": "ReCodeAgent",
+  "url": "https://github.com/intelligent-cat-lab/recodeagent",
+  "canonical_url": "https://github.com/intelligent-cat-lab/recodeagent",
+  "aliases": [],
+  "previous_urls": [],
+  "discovered_date": "2026-12-01",
+  "status": "pending",
+  "discovery": {
+    "source": "academic-primary",
+    "query": "multi agent software development official implementation",
+    "source_url": "https://arxiv.org/abs/2604.07341"
+  },
+  "verification": {
+    "official_repository_checked": true,
+    "license": "MIT",
+    "license_source": "repository_metadata",
+    "archived": false,
+    "checked_at": "2026-12-01",
+    "resolved_url": "https://github.com/intelligent-cat-lab/recodeagent",
+    "url_resolution": "github_api",
+    "repository_checked_at": "2026-12-01",
+    "license_evidence_url": "https://github.com/Intelligent-CAT-Lab/ReCodeAgent/blob/main/LICENSE"
+  },
+  "scores": {
+    "relevance": 4,
+    "factory_fit": 4,
+    "novelty": 4,
+    "documentation": 5,
+    "reproducibility": 3,
+    "maintenance": 3,
+    "evidence": 5,
+    "risk_penalty": 2
+  },
+  "selection_reason": "Official ASE 2026 artifact, MIT metadata, Docker environment, Zenodo results, and stepwise RQ reproduction document a multi-agent repository translation and validation workflow across six programming languages and four language pairs. It is a research artifact rather than a general delivery platform, and reproduction requires Claude Code through Bedrock or OpenRouter plus language toolchains.",
+  "ranking": {
+    "eligible": true,
+    "total": 73.0,
+    "score_breakdown": {
+      "relevance": 20.0,
+      "factory_fit": 12.0,
+      "novelty": 12.0,
+      "documentation": 10.0,
+      "reproducibility": 9.0,
+      "maintenance": 3.0,
+      "evidence": 15.0
+    },
+    "risk_deduction": 8.0,
+    "ranked_at": "2026-12-01"
+  }
+}
