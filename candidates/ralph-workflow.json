@@ -1,0 +1,52 @@
+{
+  "slug": "ralph-workflow",
+  "name": "Ralph Workflow",
+  "url": "https://github.com/ralph-workflow/ralph-workflow",
+  "canonical_url": "https://github.com/ralph-workflow/ralph-workflow",
+  "aliases": [],
+  "previous_urls": [],
+  "discovered_date": "2026-12-01",
+  "status": "pending",
+  "discovery": {
+    "source": "research-artifacts",
+    "query": "software engineering agent research artifact",
+    "source_url": "https://pypi.org/project/ralph-workflow/"
+  },
+  "verification": {
+    "official_repository_checked": true,
+    "license": "AGPL-3.0",
+    "license_source": "repository_metadata",
+    "archived": false,
+    "checked_at": "2026-12-01",
+    "resolved_url": "https://github.com/ralph-workflow/ralph-workflow",
+    "url_resolution": "github_api",
+    "repository_checked_at": "2026-12-01",
+    "license_evidence_url": "https://github.com/Ralph-Workflow/Ralph-Workflow/blob/main/LICENSE"
+  },
+  "scores": {
+    "relevance": 5,
+    "factory_fit": 5,
+    "novelty": 4,
+    "documentation": 5,
+    "reproducibility": 4,
+    "maintenance": 3,
+    "evidence": 4,
+    "risk_penalty": 3
+  },
+  "selection_reason": "Official AGPL-3.0 repository and PyPI artifact document a local software factory with configurable stations, gates, artifact contracts, retries, fallback agent chains, durable recovery, separate Git worktrees, and automatic integration to a mainline. It supports nine external coding-agent CLIs without holding model keys itself; risk reflects automatic Git integration and the need for a trusted task/check specification.",
+  "ranking": {
+    "eligible": true,
+    "total": 77.0,
+    "score_breakdown": {
+      "relevance": 25.0,
+      "factory_fit": 15.0,
+      "novelty": 12.0,
+      "documentation": 10.0,
+      "reproducibility": 12.0,
+      "maintenance": 3.0,
+      "evidence": 12.0
+    },
+    "risk_deduction": 12.0,
+    "ranked_at": "2026-12-01"
+  }
+}

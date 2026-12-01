@@ -1,0 +1,52 @@
+{
+  "slug": "mainworks",
+  "name": "Mainworks",
+  "url": "https://github.com/cryptob1/mainworks",
+  "canonical_url": "https://github.com/cryptob1/mainworks",
+  "aliases": [],
+  "previous_urls": [],
+  "discovered_date": "2026-12-01",
+  "status": "pending",
+  "discovery": {
+    "source": "github",
+    "query": "software engineering agent in:name,description",
+    "source_url": "https://github.com/cryptob1/mainworks"
+  },
+  "verification": {
+    "official_repository_checked": true,
+    "license": "Apache-2.0",
+    "license_source": "repository_metadata",
+    "archived": false,
+    "checked_at": "2026-12-01",
+    "resolved_url": "https://github.com/cryptob1/mainworks",
+    "url_resolution": "github_api",
+    "repository_checked_at": "2026-12-01",
+    "license_evidence_url": "https://github.com/cryptob1/mainworks/blob/main/LICENSE"
+  },
+  "scores": {
+    "relevance": 5,
+    "factory_fit": 5,
+    "novelty": 4,
+    "documentation": 4,
+    "reproducibility": 3,
+    "maintenance": 4,
+    "evidence": 4,
+    "risk_penalty": 3
+  },
+  "selection_reason": "Official repository and Apache-2.0 metadata verify a self-hosted software factory with goal-to-deploy flow, sandboxed builders, independent reviewer agents, merge trials, release rollback, Slack/lead control, and multi-machine execution. Reproducibility and risk scores reflect dedicated Linux/Docker/Node 24 infrastructure, external coding-agent accounts, production deployment privileges, and self-reported throughput rather than independent benchmark evidence.",
+  "ranking": {
+    "eligible": true,
+    "total": 73.0,
+    "score_breakdown": {
+      "relevance": 25.0,
+      "factory_fit": 15.0,
+      "novelty": 12.0,
+      "documentation": 8.0,
+      "reproducibility": 9.0,
+      "maintenance": 4.0,
+      "evidence": 12.0
+    },
+    "risk_deduction": 12.0,
+    "ranked_at": "2026-12-01"
+  }
+}
