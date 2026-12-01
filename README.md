@@ -17,12 +17,16 @@ Canonical candidate data for local-cache rebuilds. Projects and Issue views are 
 | 11 | [Agyn](candidates/agyn.json) | https://github.com/agynio/platform | AGPL-3.0 | 78.0 | True | 2026-11-23 |
 | 12 | [dsh-superagent-prototype](candidates/dsh-superagent-prototype.json) | https://github.com/deepseek-ai/dsh-superagent-prototype | MIT | 77.0 | True | 2026-11-25 |
 | 13 | [JoyCode Agent](candidates/joycode-agent.json) | https://github.com/jd-opensource/joycode-agent | MIT | 77.0 | True | 2026-11-29 |
-| 14 | [Trae Agent](candidates/trae-agent.json) | https://github.com/bytedance/trae-agent | MIT | 76.0 | True | 2026-11-24 |
-| 15 | [SWE-Adept](candidates/swe-adept.json) | https://github.com/kang-ml/swe-adept | MIT | 76.0 | True | 2026-11-29 |
-| 16 | [Agentic Project Management](candidates/agentic-project-management.json) | https://github.com/sdi2200262/agentic-project-management | MPL-2.0 | 75.0 | True | 2026-11-25 |
-| 17 | [Xum](candidates/xum.json) | https://github.com/coder/xum | AGPL-3.0 | 73.0 | True | 2026-11-25 |
-| 18 | [SWE-Ladder](candidates/swe-ladder.json) | https://github.com/zju-real/swe-ladder | Apache-2.0 | 60.0 | True | 2026-11-25 |
-| 19 | [AI Test Engineer](candidates/ai-test-engineer.json) | https://github.com/andregasser/ai-test-engineer | MIT | 51.0 | True | 2026-11-29 |
+| 14 | [Ralph Workflow](candidates/ralph-workflow.json) | https://github.com/ralph-workflow/ralph-workflow | AGPL-3.0 | 77.0 | True | 2026-12-01 |
+| 15 | [Trae Agent](candidates/trae-agent.json) | https://github.com/bytedance/trae-agent | MIT | 76.0 | True | 2026-11-24 |
+| 16 | [SWE-Adept](candidates/swe-adept.json) | https://github.com/kang-ml/swe-adept | MIT | 76.0 | True | 2026-11-29 |
+| 17 | [Agentic Project Management](candidates/agentic-project-management.json) | https://github.com/sdi2200262/agentic-project-management | MPL-2.0 | 75.0 | True | 2026-11-25 |
+| 18 | [Xum](candidates/xum.json) | https://github.com/coder/xum | AGPL-3.0 | 73.0 | True | 2026-11-25 |
+| 19 | [Mainworks](candidates/mainworks.json) | https://github.com/cryptob1/mainworks | Apache-2.0 | 73.0 | True | 2026-12-01 |
+| 20 | [ReCodeAgent](candidates/recodeagent.json) | https://github.com/intelligent-cat-lab/recodeagent | MIT | 73.0 | True | 2026-12-01 |
+| 21 | [Prometheus](candidates/prometheus.json) | https://github.com/euniai/prometheus | GPL-3.0 | 72.0 | True | 2026-12-01 |
+| 22 | [SWE-Ladder](candidates/swe-ladder.json) | https://github.com/zju-real/swe-ladder | Apache-2.0 | 60.0 | True | 2026-11-25 |
+| 23 | [AI Test Engineer](candidates/ai-test-engineer.json) | https://github.com/andregasser/ai-test-engineer | MIT | 51.0 | True | 2026-11-29 |
 | — | [Agentless](candidates/agentless.json) | https://github.com/OpenAutoCoder/Agentless | — | — | False | 2026-11-21 |
 | — | [ChatDev](candidates/chatdev.json) | https://github.com/OpenBMB/ChatDev | — | — | False | 2026-11-21 |
 | — | [MetaGPT](candidates/metagpt.json) | https://github.com/FoundationAgents/MetaGPT | — | — | False | 2026-11-21 |
