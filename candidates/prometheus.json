@@ -1,0 +1,52 @@
+{
+  "slug": "prometheus",
+  "name": "Prometheus",
+  "url": "https://github.com/euniai/prometheus",
+  "canonical_url": "https://github.com/euniai/prometheus",
+  "aliases": [],
+  "previous_urls": [],
+  "discovered_date": "2026-12-01",
+  "status": "pending",
+  "discovery": {
+    "source": "academic-primary",
+    "query": "agentic software engineering official code",
+    "source_url": "https://arxiv.org/abs/2507.19942"
+  },
+  "verification": {
+    "official_repository_checked": true,
+    "license": "GPL-3.0",
+    "license_source": "repository_metadata",
+    "archived": false,
+    "checked_at": "2026-12-01",
+    "resolved_url": "https://github.com/euniai/prometheus",
+    "url_resolution": "github_api",
+    "repository_checked_at": "2026-12-01",
+    "license_evidence_url": "https://github.com/EuniAI/Prometheus/blob/main/LICENSE"
+  },
+  "scores": {
+    "relevance": 5,
+    "factory_fit": 4,
+    "novelty": 4,
+    "documentation": 4,
+    "reproducibility": 3,
+    "maintenance": 3,
+    "evidence": 5,
+    "risk_penalty": 3
+  },
+  "selection_reason": "Official paper-linked repository and GPL-3.0 metadata verify a research-backed multi-agent platform with unified codebase knowledge graphs, issue classification, bug reproduction, patch generation, Docker-isolated validation, PostgreSQL checkpointing, and Neo4j context retrieval. Reproducibility is constrained by model credentials and multiple services; risk reflects GPL/commercial dual licensing and autonomous patch infrastructure.",
+  "ranking": {
+    "eligible": true,
+    "total": 72.0,
+    "score_breakdown": {
+      "relevance": 25.0,
+      "factory_fit": 12.0,
+      "novelty": 12.0,
+      "documentation": 8.0,
+      "reproducibility": 9.0,
+      "maintenance": 3.0,
+      "evidence": 15.0
+    },
+    "risk_deduction": 12.0,
+    "ranked_at": "2026-12-01"
+  }
+}
