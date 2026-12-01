@@ -23,6 +23,10 @@
     "spec-kitty",
     "cli-agent-orchestrator",
     "joycode-agent",
-    "ai-test-engineer"
+    "ai-test-engineer",
+    "mainworks",
+    "ralph-workflow",
+    "prometheus",
+    "recodeagent"
   ]
 }
