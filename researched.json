@@ -296,7 +296,7 @@
         "github_push": "passed_oauth_device_temporary_ed25519_deploy_key_ssh443",
         "temporary_deploy_key": "created_id_171037098_then_deleted_credentials_cleaned",
         "remote_branch_tip": "matches_approved_head_4aff02259c5057451b89f484610b211fbc881f28",
-        "pull_request": "created_open_pr_61_head_base_and_13_file_scope_verified_not_merged",
+        "pull_request": "created_open_pr_61_head_base_and_file_scope_verified_not_merged",
         "merge_policy": "pull_request_open_manual_merge_only"
       },
       "status": "published_as_preview_version",
@@ -494,9 +494,64 @@
       "registry_pr_number": 6,
       "registry_pr_url": "https://github.com/lance-r17/agent-software-factory-registry/pull/6",
       "registry_pr_status": "awaiting_manual_merge"
+    },
+    {
+      "date": "2026-11-29",
+      "slug": "superqode",
+      "name": "SuperQode",
+      "version": "PyPI 2.35.0 · main@61b3013",
+      "version_note": "PyPI superqode 2.35.0（requires-python >=3.12,<3.14，Apache-2.0）；仓库基线 superagenticai/superqode main@61b3013d02295265ceede5c515d5c5540fd66644（2026-11-28T19:33:37Z）。",
+      "route": "#/solutions/superqode",
+      "route_en": "#/en/solutions/superqode",
+      "website_version": "6fe6cb6",
+      "branch": "solution/superqode-2026-11-29",
+      "head_sha": "6fe6cb626b43898931c021431d6e39e66e897bb3",
+      "repo": "lance-r17/agent-software-factory",
+      "issue_number": 67,
+      "issue_url": "https://github.com/lance-r17/agent-software-factory/issues/67",
+      "status": "published_as_preview_version",
+      "verification_level": "B",
+      "sources": [
+        "https://github.com/superagenticai/superqode",
+        "https://pypi.org/project/superqode/",
+        "https://github.com/superagenticai/superqode/blob/61b3013d02295265ceede5c515d5c5540fd66644/README.md",
+        "https://github.com/superagenticai/superqode/blob/61b3013d02295265ceede5c515d5c5540fd66644/docs/advanced/software-factory.md",
+        "https://docs.superqode.dev/advanced/software-factory/",
+        "https://superqode.dev",
+        "https://github.com/lance-r17/agent-software-factory/issues/67",
+        "https://github.com/superagenticai/superqode/blob/61b3013d02295265ceede5c515d5c5540fd66644/LICENSE"
+      ],
+      "verification": {
+        "repository_consistency": "passed: 23 skills, 22 deploy skills, 22 registered deploy skills, no errors or warnings",
+        "production_build": "passed after recovery and overflow fix",
+        "browser_checks": "passed: 26 routes scanned on desktop and 26 routes on 375px, both locales; no horizontal overflow",
+        "interactions": "passed: language switching preserves /solutions/superqode and #deploy in both directions, desktop tabs click and ArrowRight focus, mobile dropdown selection/Escape/focus restoration, zh/en manual modal, real clipboard copy and real .md download",
+        "downloaded_skill_verified": "zh superqode-deploy.md 14094 bytes SHA-256 80c27e54587ea666ec46b9642b721168cf9d4d7ffc426ac94477f2b83c501cf3; en 13951 bytes SHA-256 9f09cc8b4e2e98b6a63ec3f81aba16b6b5eae52fa9ab1be2b25033a769d6073a",
+        "console_errors": 0,
+        "page_errors": 0,
+        "local_http_errors": 0,
+        "local_request_failures": 0,
+        "horizontal_overflow": 0,
+        "english_cjk_residue": 0,
+        "snapshot": "passed: 15 items, 173 files verified by SHA-256, bilingual SuperQode skills included",
+        "workspace_recovery": "passed: missing /mnt/agents/output/app recovered from the previous verified pending snapshot onto current origin/main 8447fb0; main-only README.en.md and docs/ preserved; SuperQode changes replayed as one solution commit",
+        "fix_applied": "English SuperQode hero highlight now wraps across lines at desktop width; 1440px scrollWidth is exactly 1440 and no overflowing elements remain",
+        "npm_audit": "recorded only: 16 vulnerabilities (1 low, 3 moderate, 12 high); npm audit fix not run",
+        "cli_evidence": "venv install superqode 2.35.0 passed; superqode/sq --version passed; sq factory/work/harness --help passed; sq harness init+validate+explain+doctor passed (0 blockers, 0 warnings, 17 checks)",
+        "cli_failures_documented": "pip --prefix partial install failed (documented); uv --python 3.13 managed download timed out (documented)",
+        "model_or_real_delivery_executed": false
+      },
+      "pr_number": 68,
+      "pr_url": "https://github.com/lance-r17/agent-software-factory/pull/68",
+      "push": {
+        "branch": "solution/superqode-2026-11-29",
+        "head": "6fe6cb626b43898931c021431d6e39e66e897bb3",
+        "remote_verified": true,
+        "temporary_deploy_key_deleted": true
+      }
     }
   ],
-  "latest_website_version": "87064f5",
+  "latest_website_version": "6fe6cb6",
   "orphaned_entries": [
     {
       "slug": "auto-code-rover",
