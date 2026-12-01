@@ -1,0 +1,52 @@
+{
+  "slug": "joycode-agent",
+  "name": "JoyCode Agent",
+  "url": "https://github.com/jd-opensource/joycode-agent",
+  "canonical_url": "https://github.com/jd-opensource/joycode-agent",
+  "aliases": [],
+  "previous_urls": [],
+  "discovered_date": "2026-11-29",
+  "status": "pending",
+  "discovery": {
+    "source": "chinese-discovery",
+    "query": "开源 软件工程 Agent 官方仓库",
+    "source_url": "https://gitee.com/JD-opensource/joycode-agent"
+  },
+  "verification": {
+    "official_repository_checked": true,
+    "license": "MIT",
+    "license_source": "repository_metadata",
+    "archived": false,
+    "checked_at": "2026-11-29",
+    "resolved_url": "https://github.com/jd-opensource/joycode-agent",
+    "url_resolution": "github_api",
+    "repository_checked_at": "2026-11-29",
+    "license_evidence_url": "https://github.com/jd-opensource/joycode-agent/blob/main/LICENSE"
+  },
+  "scores": {
+    "relevance": 5,
+    "factory_fit": 4,
+    "novelty": 4,
+    "documentation": 4,
+    "reproducibility": 4,
+    "maintenance": 4,
+    "evidence": 4,
+    "risk_penalty": 2
+  },
+  "selection_reason": "Enterprise-grade open-source issue-to-patch pipeline with a published SWE-bench Verified result and a distinct patch-test co-generation loop.",
+  "ranking": {
+    "eligible": true,
+    "total": 77.0,
+    "score_breakdown": {
+      "relevance": 25.0,
+      "factory_fit": 12.0,
+      "novelty": 12.0,
+      "documentation": 8.0,
+      "reproducibility": 12.0,
+      "maintenance": 4.0,
+      "evidence": 12.0
+    },
+    "risk_deduction": 8.0,
+    "ranked_at": "2026-11-29"
+  }
+}

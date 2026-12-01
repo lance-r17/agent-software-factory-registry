@@ -1,0 +1,52 @@
+{
+  "slug": "swe-adept",
+  "name": "SWE-Adept",
+  "url": "https://github.com/kang-ml/swe-adept",
+  "canonical_url": "https://github.com/kang-ml/swe-adept",
+  "aliases": [],
+  "previous_urls": [],
+  "discovered_date": "2026-11-29",
+  "status": "pending",
+  "discovery": {
+    "source": "academic-primary",
+    "query": "repository level issue resolution official code",
+    "source_url": "https://arxiv.org/abs/2603.01327"
+  },
+  "verification": {
+    "official_repository_checked": true,
+    "license": "MIT",
+    "license_source": "repository_metadata",
+    "archived": false,
+    "checked_at": "2026-11-29",
+    "resolved_url": "https://github.com/kang-ml/swe-adept",
+    "url_resolution": "github_api",
+    "repository_checked_at": "2026-11-29",
+    "license_evidence_url": "https://github.com/kang-ml/SWE-Adept/blob/main/LICENSE"
+  },
+  "scores": {
+    "relevance": 5,
+    "factory_fit": 3,
+    "novelty": 4,
+    "documentation": 4,
+    "reproducibility": 4,
+    "maintenance": 3,
+    "evidence": 5,
+    "risk_penalty": 2
+  },
+  "selection_reason": "Peer-reviewed (AACL-IJCNLP 2026) official implementation of a repository-level issue resolution agent with a distinct two-agent localization/resolution workflow.",
+  "ranking": {
+    "eligible": true,
+    "total": 76.0,
+    "score_breakdown": {
+      "relevance": 25.0,
+      "factory_fit": 9.0,
+      "novelty": 12.0,
+      "documentation": 8.0,
+      "reproducibility": 12.0,
+      "maintenance": 3.0,
+      "evidence": 15.0
+    },
+    "risk_deduction": 8.0,
+    "ranked_at": "2026-11-29"
+  }
+}
