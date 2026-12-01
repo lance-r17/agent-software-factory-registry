@@ -125,6 +125,20 @@
           "error": "HTTP 403 rate limit during manual metadata checks for kang-ml/SWE-Adept and jd-opensource/joycode-agent; licenses verified instead via official root LICENSE files, archived status via official repository pages"
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "imported_at": "2026-12-01T05:49:38.157567+00:00",
+      "dry_run": false,
+      "added": [
+        "mainworks",
+        "ralph-workflow",
+        "prometheus",
+        "recodeagent"
+      ],
+      "duplicates": [],
+      "rejected": [],
+      "source_errors": []
     }
   ]
 }
