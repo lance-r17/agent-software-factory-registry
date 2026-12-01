@@ -3,11 +3,11 @@
   "authority": "github_registry",
   "source_repository": "lance-r17/agent-software-factory",
   "registry_repository": "lance-r17/agent-software-factory-registry",
-  "exported_at": "2026-11-29T02:23:52.202560+00:00",
+  "exported_at": "2026-12-01T01:51:47.885333+00:00",
   "counts": {
-    "candidates": 18,
-    "solutions": 9,
+    "candidates": 23,
+    "solutions": 10,
     "orphaned_entries": 2,
-    "discovery_runs": 8
+    "discovery_runs": 9
   }
 }

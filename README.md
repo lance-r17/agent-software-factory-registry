@@ -12,12 +12,17 @@ Canonical candidate data for local-cache rebuilds. Projects and Issue views are 
 | 6 | [Loom](candidates/loom.json) | https://github.com/valkor-ai/loom | Apache-2.0 | 83.0 | True | 2026-11-24 |
 | 7 | [LoopForge](candidates/loopforge.json) | https://github.com/tencent/loopforge | MIT | 83.0 | True | 2026-11-24 |
 | 8 | [Robin (Open SWE)](candidates/open-swe.json) | https://github.com/langchain-ai/open-swe | MIT | 80.0 | True | 2026-11-24 |
-| 9 | [Agyn](candidates/agyn.json) | https://github.com/agynio/platform | AGPL-3.0 | 78.0 | True | 2026-11-23 |
-| 10 | [dsh-superagent-prototype](candidates/dsh-superagent-prototype.json) | https://github.com/deepseek-ai/dsh-superagent-prototype | MIT | 77.0 | True | 2026-11-25 |
-| 11 | [Trae Agent](candidates/trae-agent.json) | https://github.com/bytedance/trae-agent | MIT | 76.0 | True | 2026-11-24 |
-| 12 | [Agentic Project Management](candidates/agentic-project-management.json) | https://github.com/sdi2200262/agentic-project-management | MPL-2.0 | 75.0 | True | 2026-11-25 |
-| 13 | [Xum](candidates/xum.json) | https://github.com/coder/xum | AGPL-3.0 | 73.0 | True | 2026-11-25 |
-| 14 | [SWE-Ladder](candidates/swe-ladder.json) | https://github.com/zju-real/swe-ladder | Apache-2.0 | 60.0 | True | 2026-11-25 |
+| 9 | [CLI Agent Orchestrator](candidates/cli-agent-orchestrator.json) | https://github.com/awslabs/cli-agent-orchestrator | Apache-2.0 | 80.0 | True | 2026-11-29 |
+| 10 | [Spec Kitty](candidates/spec-kitty.json) | https://github.com/spec-kitty/spec-kitty | MIT | 80.0 | True | 2026-11-29 |
+| 11 | [Agyn](candidates/agyn.json) | https://github.com/agynio/platform | AGPL-3.0 | 78.0 | True | 2026-11-23 |
+| 12 | [dsh-superagent-prototype](candidates/dsh-superagent-prototype.json) | https://github.com/deepseek-ai/dsh-superagent-prototype | MIT | 77.0 | True | 2026-11-25 |
+| 13 | [JoyCode Agent](candidates/joycode-agent.json) | https://github.com/jd-opensource/joycode-agent | MIT | 77.0 | True | 2026-11-29 |
+| 14 | [Trae Agent](candidates/trae-agent.json) | https://github.com/bytedance/trae-agent | MIT | 76.0 | True | 2026-11-24 |
+| 15 | [SWE-Adept](candidates/swe-adept.json) | https://github.com/kang-ml/swe-adept | MIT | 76.0 | True | 2026-11-29 |
+| 16 | [Agentic Project Management](candidates/agentic-project-management.json) | https://github.com/sdi2200262/agentic-project-management | MPL-2.0 | 75.0 | True | 2026-11-25 |
+| 17 | [Xum](candidates/xum.json) | https://github.com/coder/xum | AGPL-3.0 | 73.0 | True | 2026-11-25 |
+| 18 | [SWE-Ladder](candidates/swe-ladder.json) | https://github.com/zju-real/swe-ladder | Apache-2.0 | 60.0 | True | 2026-11-25 |
+| 19 | [AI Test Engineer](candidates/ai-test-engineer.json) | https://github.com/andregasser/ai-test-engineer | MIT | 51.0 | True | 2026-11-29 |
 | — | [Agentless](candidates/agentless.json) | https://github.com/OpenAutoCoder/Agentless | — | — | False | 2026-11-21 |
 | — | [ChatDev](candidates/chatdev.json) | https://github.com/OpenBMB/ChatDev | — | — | False | 2026-11-21 |
 | — | [MetaGPT](candidates/metagpt.json) | https://github.com/FoundationAgents/MetaGPT | — | — | False | 2026-11-21 |
