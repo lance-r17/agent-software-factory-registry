@@ -296,7 +296,7 @@
         "github_push": "passed_oauth_device_temporary_ed25519_deploy_key_ssh443",
         "temporary_deploy_key": "created_id_171037098_then_deleted_credentials_cleaned",
         "remote_branch_tip": "matches_approved_head_4aff02259c5057451b89f484610b211fbc881f28",
-        "pull_request": "created_open_pr_61_head_base_and_file_scope_verified_not_merged",
+        "pull_request": "created_open_pr_61_head_base_and_13_file_scope_verified_not_merged",
         "merge_policy": "pull_request_open_manual_merge_only"
       },
       "status": "published_as_preview_version",
